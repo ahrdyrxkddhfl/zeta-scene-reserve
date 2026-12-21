@@ -1,0 +1,5 @@
+private/
+.env
+.claude/settings.local.json
+CLAUDE.md
+docs/decisions.md
