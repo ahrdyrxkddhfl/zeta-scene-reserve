@@ -76,6 +76,9 @@ Node.js가 있으면 `node --test`로 규칙 테스트 40개를 돌릴 수 있�
 
 **⚡무료 자르지 않은 영상** (2분 30초): ⚡무료를 누르고, 선택지를 받고, 골라서 보내기까지 배속 없이 그대로입니다.
 
+https://github.com/user-attachments/assets/3a828eb7-6fce-40cc-be26-e6e01ac54178
+
+
 
 ### 4. 장면이 나오면 빨간 점
 
