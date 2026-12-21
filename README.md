@@ -8,6 +8,9 @@
 
 **전체 시연 영상** (자르지 않은 9분 49초): 장면을 예약하고 평소처럼 대화하다가, 끝부분에서 주원이 무너지는 장면이 나옵니다.
 
+https://github.com/user-attachments/assets/1cadd63f-515b-492a-a1b7-53f3d77beb3b
+
+
 
 <br>
 
